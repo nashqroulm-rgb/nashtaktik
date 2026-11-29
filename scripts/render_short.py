@@ -135,7 +135,8 @@ def render_multiscene_short(
     filter_complex = (
         f"[0:v]ass='{ass_escaped}'{fontsdir_opt}[vout];"
         f"[2:a]volume=0.14,afade=t=out:st={fade_start:.2f}:d=2.0[bgm];"
-        f"[1:a][bgm]amix=inputs=2:duration=first:dropout_transition=2[aout]"
+        f"[1:a][bgm]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,"
+        f"loudnorm=I=-14:TP=-1.5:LRA=9[aout]"
     )
     
     cmd_mux = [
@@ -151,8 +152,9 @@ def render_multiscene_short(
         "-crf", "21",
         "-pix_fmt", "yuv420p",
         "-c:a", "aac",
-        "-b:a", "128k",
-        "-ar", "44100",
+        "-b:a", "192k",
+        "-ar", "48000",
+        "-ac", "2",
         "-shortest",
         "-movflags", "+faststart",
         output_video_path

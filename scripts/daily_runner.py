@@ -255,6 +255,15 @@ def run_daily_pipeline(target_day: str | None = None, target_week: int | None = 
         raise RuntimeError(f"Rendered video corrupted (moov atom missing or unreadable): {output_video}")
     rendered_dur = float(check_res.stdout.strip())
     print(f"[Verification] Master video verified: {rendered_dur:.2f}s, {output_video.stat().st_size / (1024*1024):.2f} MB")
+
+    qc_script = Path(__file__).resolve().parent / "pre_publish_qc.py"
+    if not qc_script.exists():
+        qc_script = Path(r"c:\Users\K4G3\social-fleet-assets\.agents\scripts\pre_publish_qc.py")
+    if qc_script.exists():
+        qc_res = subprocess.run([sys.executable, str(qc_script), "--video", str(output_video), "--mode", "shorts", "--min-width", "1080"], capture_output=True, text=True)
+        print(qc_res.stdout)
+        if qc_res.returncode != 0:
+            raise RuntimeError(f"Pre-Publish QC Gate rejected short: {qc_res.stdout}")
     
     # 5. Publish
     if dry_run:

@@ -59,6 +59,11 @@ jobs:
           JSON_PATH="curriculum/${WEEK}/long_form.json"
           
           if [ ! -f "$JSON_PATH" ]; then
+            if [ -z "$INPUT_WEEK" ]; then
+              echo "::warning::[GRACEFUL_HOLD] Next week metadata ($JSON_PATH) not yet staged. Holding until long-form episode is staged."
+              echo "SKIPPED=true" >> $GITHUB_ENV
+              exit 0
+            fi
             echo "Error: Missing $JSON_PATH"
             exit 1
           fi
