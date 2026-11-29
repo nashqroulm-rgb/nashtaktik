@@ -1,0 +1,42 @@
+{
+  "short_number": 2,
+  "parent_long_form": "Garis Keempat Rahasia Caesar: Cara Mematahkan 7.000 Kavaleri Pompey di Pharsalus (48 SM)",
+  "channel": "@nashtaktik",
+  "day": "Selasa",
+  "type": "The Genius Turnaround",
+  "title": "Garis Keempat Rahasia: Trik Julius Caesar Mematahkan 7.000 Kavaleri",
+  "target_duration_seconds": 40,
+  "spoken_text": "Saat melihat tujuh ribu kavaleri Pompey mengincar sayap kanannya, Julius Caesar sadar formasi tiga baris biasa akan jebol. Diam-diam ia menarik enam kohort veteran dari garis belakang lalu menyembunyikannya miring di balik debu kavaleri. Begitu kavaleri aristokrat Labienus menyerbu maju, seribu penunggang kuda Caesar sengaja mundur teratur membuka celah. Tepat ketika kavaleri musuh melambat karena formasi rapat, tiga ribu tombak garis keempat menyergap dari balik tirai debu. Seluruh sayap kavaleri Pompey hancur berantakan karena mereka bertarung melawan jebakan yang tak pernah mereka duga!",
+  "seamless_loop_target": "Saat melihat tujuh ribu kavaleri Pompey mengincar sayap kanannya, Julius Caesar sadar formasi tiga baris biasa akan jebol...",
+  "visual_direction": "1080x1920 1-to-1 Pharsalus 4K cinematic battle visuals with Kinetic Gold ASS subtitles.",
+  "scene_images": [
+    "caesar_triple_line.jpg",
+    "soldiers_hidden_behind_cavalry.jpg",
+    "cavalry_advance_plain.jpg",
+    "fourth_line_kneeling_ambush.jpg",
+    "pompey_fleeing_cavalry.jpg"
+  ],
+  "word_count": 82,
+  "beats": [
+    {
+      "text": "Saat melihat tujuh ribu kavaleri Pompey mengincar sayap kanannya, Julius Caesar sadar formasi tiga baris biasa akan jebol.",
+      "image": "caesar_triple_line.jpg"
+    },
+    {
+      "text": "Diam-diam ia menarik enam kohort veteran dari garis belakang lalu menyembunyikannya miring di balik debu kavaleri.",
+      "image": "soldiers_hidden_behind_cavalry.jpg"
+    },
+    {
+      "text": "Begitu kavaleri aristokrat Labienus menyerbu maju, seribu penunggang kuda Caesar sengaja mundur teratur membuka celah.",
+      "image": "cavalry_advance_plain.jpg"
+    },
+    {
+      "text": "Tepat ketika kavaleri musuh melambat karena formasi rapat, tiga ribu tombak garis keempat menyergap dari balik tirai debu.",
+      "image": "fourth_line_kneeling_ambush.jpg"
+    },
+    {
+      "text": "Seluruh sayap kavaleri Pompey hancur berantakan karena mereka bertarung melawan jebakan yang tak pernah mereka duga!",
+      "image": "pompey_fleeing_cavalry.jpg"
+    }
+  ]
+}

@@ -20,13 +20,17 @@ def get_env_var(name: str, default: str = "") -> str:
     val = os.environ.get(name)
     if val:
         return val.strip()
-    env_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env")
-    if os.path.exists(env_path):
-        with open(env_path, "r", encoding="utf-8") as f:
-            for line in f:
-                line = line.strip()
-                if line.startswith(f"{name}="):
-                    return line.split("=", 1)[1].strip()
+    candidate_paths = [
+        os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env"),
+        r"C:\Users\K4G3\social-fleet-assets\nash\NASH-02_nash_taktik_sejarah\.env",
+    ]
+    for env_path in candidate_paths:
+        if os.path.exists(env_path):
+            with open(env_path, "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if line.startswith(f"{name}="):
+                        return line.split("=", 1)[1].strip()
     return default
 
 def get_yt_access_token() -> str:
@@ -290,9 +294,13 @@ def publish_week_long_form(week_str: str, schedule_time: str | None = None, vide
         thumb_path=thumb_path
     )
     
-    # 2. Upload to Zernio (TikTok + Instagram)
+    # 2. Upload to Zernio (TikTok + Instagram) with fault isolation so YouTube receipt always persists
     z_caption = f"{title}\n\n{desc[:300]}\n\n#sejarahperang #taktikmiliter #nashtaktik"
-    z_res = upload_zernio(video_path, z_caption)
+    try:
+        z_res = upload_zernio(video_path, z_caption)
+    except Exception as ze:
+        print(f"[Zernio] Warning: Long-form Zernio upload failed ({ze}); preserving YouTube publication state.")
+        z_res = {"ok": False, "error": str(ze)}
     
     # Update long_form.json with published URLs
     data["published_youtube_url"] = res["url"]
@@ -304,7 +312,7 @@ def publish_week_long_form(week_str: str, schedule_time: str | None = None, vide
         data["published_instagram_status"] = "DISPATCHED"
         
     with open(json_path, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=2)
+        json.dump(data, f, indent=2, ensure_ascii=False)
         
     print(f"\n[Success] Updated {json_path.name} with publication details.")
 
@@ -333,6 +341,8 @@ def publish_week_long_form(week_str: str, schedule_time: str | None = None, vide
                 state_data[staging_key]["status"] = "ACTIVE_PUBLISHING"
                 if "long_form" in state_data[staging_key]:
                     state_data[staging_key]["long_form"]["status"] = "PUBLISHED"
+                    state_data[staging_key]["long_form"]["youtube_url"] = res["url"]
+                    state_data[staging_key]["long_form"]["youtube_video_id"] = res["videoId"]
                     
             # Update previous week staging
             prev_staging_key = f"week_{week_num - 1:03d}_staging"
@@ -341,18 +351,24 @@ def publish_week_long_form(week_str: str, schedule_time: str | None = None, vide
                 if "long_form" in state_data[prev_staging_key]:
                     state_data[prev_staging_key]["long_form"]["status"] = "PUBLISHED"
 
-            # Check if this is the start of a week cycle (Sunday or Monday)
-            current_day = time.strftime("%A").lower()
-            if current_day in ("sunday", "saturday"):
+            # Always prime the new week's Shorts queue starting from Senin unless Senin is already published
+            hist_path = REPO_DIR / "state" / "publish_history.json"
+            senin_published = False
+            if hist_path.exists():
+                try:
+                    hist_items = json.loads(hist_path.read_text(encoding="utf-8"))
+                    senin_published = any(
+                        h.get("type") == "short" and h.get("week") == week_num and str(h.get("day", "")).lower() == "senin"
+                        for h in hist_items
+                    )
+                except Exception:
+                    pass
+            if not senin_published:
                 state_data["next_short_index"] = 1
                 state_data["next_short_day"] = "senin"
-            elif current_day == "monday":
-                # If published on Monday, prime for Tuesday Short 2
-                state_data["next_short_index"] = 2
-                state_data["next_short_day"] = "selasa"
 
             with open(state_path, "w", encoding="utf-8") as sf:
-                json.dump(state_data, sf, indent=2)
+                json.dump(state_data, sf, indent=2, ensure_ascii=False)
             print(f"[Success] Updated {state_path.name} with publication and active week state.")
         except Exception as e:
             print(f"[Warning] Failed to update campaign_state.json: {e}")

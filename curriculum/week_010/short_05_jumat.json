@@ -1,0 +1,42 @@
+{
+  "short_number": 5,
+  "parent_long_form": "Garis Keempat Rahasia Caesar: Cara Mematahkan 7.000 Kavaleri Pompey di Pharsalus (48 SM)",
+  "channel": "@nashtaktik",
+  "day": "Jumat",
+  "type": "Psychological Warfare",
+  "title": "Detik Pompey Membisu di Kemah dan Runtuhnya Moral Pasukan Senat",
+  "target_duration_seconds": 37,
+  "spoken_text": "Seluruh rencana perang Pompey di Pharsalus bergantung penuh pada satu jurus pamungkas: sapuan tujuh ribu kavaleri. Namun saat sayap kirinya rontok dan infantri cadangan Caesar menikam dari samping, garis Senat langsung terjepit dua arah. Melihat kepulan debu pasukannya pecah tak terkendali, Pompey justru kehilangan kata-kata dan meninggalkan medan pertempuran. Tanpa komando tertinggi, puluhan ribu prajurit Senat meninggalkan kemah mewah mereka dan lari menuju perbukitan. Begitu seorang panglima kehilangan kendali atas jiwanya sendiri, ribuan prajurit di bawahnya ikut runtuh seketika!",
+  "seamless_loop_target": "Seluruh rencana perang Pompey di Pharsalus bergantung penuh pada satu jurus pamungkas...",
+  "visual_direction": "1080x1920 1-to-1 Pharsalus 4K cinematic battle visuals with Kinetic Gold ASS subtitles.",
+  "scene_images": [
+    "cavalry_advance_plain.jpg",
+    "caesar_flanking_attack.jpg",
+    "pompey_watching_collapse.jpg",
+    "pompey_captured_banquet.jpg",
+    "pompey_signet_ring.jpg"
+  ],
+  "word_count": 78,
+  "beats": [
+    {
+      "text": "Seluruh rencana perang Pompey di Pharsalus bergantung penuh pada satu jurus pamungkas: sapuan tujuh ribu kavaleri.",
+      "image": "cavalry_advance_plain.jpg"
+    },
+    {
+      "text": "Namun saat sayap kirinya rontok dan infantri cadangan Caesar menikam dari samping, garis Senat langsung terjepit dua arah.",
+      "image": "caesar_flanking_attack.jpg"
+    },
+    {
+      "text": "Melihat kepulan debu pasukannya pecah tak terkendali, Pompey justru kehilangan kata-kata dan meninggalkan medan pertempuran.",
+      "image": "pompey_watching_collapse.jpg"
+    },
+    {
+      "text": "Tanpa komando tertinggi, puluhan ribu prajurit Senat meninggalkan kemah mewah mereka dan lari menuju perbukitan.",
+      "image": "pompey_captured_banquet.jpg"
+    },
+    {
+      "text": "Begitu seorang panglima kehilangan kendali atas jiwanya sendiri, ribuan prajurit di bawahnya ikut runtuh seketika!",
+      "image": "pompey_signet_ring.jpg"
+    }
+  ]
+}

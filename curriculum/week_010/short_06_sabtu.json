@@ -1,0 +1,42 @@
+{
+  "short_number": 6,
+  "parent_long_form": "Garis Keempat Rahasia Caesar: Cara Mematahkan 7.000 Kavaleri Pompey di Pharsalus (48 SM)",
+  "channel": "@nashtaktik",
+  "day": "Sabtu",
+  "type": "The Commander's Creed",
+  "title": "24.000 Tawanan Diampuni: Mengapa Pharsalus Menjadikan Caesar Penguasa Roma",
+  "target_duration_seconds": 38,
+  "spoken_text": "Terjebak di perbukitan tandus tanpa akses air sungai, sisa pasukan Pompey akhirnya terpaksa meletakkan senjata. Dua puluh empat ribu prajurit Romawi berlutut menyerah di hadapan Julius Caesar menunggu hukuman mati perang saudara. Namun Caesar menolak pembantaian dan memberikan amnesti penuh kepada musuh-musuhnya yang bersedia berdamai. Belas kasihan taktis itu melumpuhkan perlawanan politik Senat jauh lebih cepat daripada tebasan pedang. Panglima besar tahu kapan harus menghancurkan lawan di medan tempur dan kapan harus merangkul mereka demi memenangi sejarah!",
+  "seamless_loop_target": "Terjebak di perbukitan tandus tanpa akses air sungai, sisa pasukan Pompey akhirnya terpaksa meletakkan senjata...",
+  "visual_direction": "1080x1920 1-to-1 Pharsalus 4K cinematic battle visuals with Kinetic Gold ASS subtitles.",
+  "scene_images": [
+    "enipeus_river_flank.jpg",
+    "surrender_aftermath_hillside.jpg",
+    "caesar_aftermath_ride.jpg",
+    "camp_duel_hills.jpg",
+    "pharsalus_aftermath_shields.jpg"
+  ],
+  "word_count": 76,
+  "beats": [
+    {
+      "text": "Terjebak di perbukitan tandus tanpa akses air sungai, sisa pasukan Pompey akhirnya terpaksa meletakkan senjata.",
+      "image": "enipeus_river_flank.jpg"
+    },
+    {
+      "text": "Dua puluh empat ribu prajurit Romawi berlutut menyerah di hadapan Julius Caesar menunggu hukuman mati perang saudara.",
+      "image": "surrender_aftermath_hillside.jpg"
+    },
+    {
+      "text": "Namun Caesar menolak pembantaian dan memberikan amnesti penuh kepada musuh-musuhnya yang bersedia berdamai.",
+      "image": "caesar_aftermath_ride.jpg"
+    },
+    {
+      "text": "Belas kasihan taktis itu melumpuhkan perlawanan politik Senat jauh lebih cepat daripada tebasan pedang.",
+      "image": "camp_duel_hills.jpg"
+    },
+    {
+      "text": "Panglima besar tahu kapan harus menghancurkan lawan di medan tempur dan kapan harus merangkul mereka demi memenangi sejarah!",
+      "image": "pharsalus_aftermath_shields.jpg"
+    }
+  ]
+}

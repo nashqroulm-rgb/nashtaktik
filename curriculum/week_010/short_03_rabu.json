@@ -1,0 +1,42 @@
+{
+  "short_number": 3,
+  "parent_long_form": "Garis Keempat Rahasia Caesar: Cara Mematahkan 7.000 Kavaleri Pompey di Pharsalus (48 SM)",
+  "channel": "@nashtaktik",
+  "day": "Rabu",
+  "type": "Weapon & Shield Secret",
+  "title": "Feri Faciem! Perintah Brutal Caesar Menggunakan Pilum Sebagai Tombak",
+  "target_duration_seconds": 39,
+  "spoken_text": "Di Pharsalus, Julius Caesar membalik aturan baku legiun: ia melarang pasukannya melempar lembing pilum. Enam kohort rahasia diperintahkan menggenggam erat pilum tegak sebagai tombak tusuk jarak nol melawan kavaleri. Saat benturan terjadi, Caesar memberi perintah dingin untuk tidak menebas kaki kuda, melainkan menusuk ke arah wajah penunggang. Kavaleri muda bangsawan Roma yang terbiasa pamer zirah mengkilap langsung gentar menghadapi ujung besi di depan mata. Mengenali psikologi lawan membuat senjata sederhana jauh lebih mematikan daripada keunggulan jumlah pasukan!",
+  "seamless_loop_target": "Di Pharsalus, Julius Caesar membalik aturan baku legiun: ia melarang pasukannya melempar lembing pilum...",
+  "visual_direction": "1080x1920 1-to-1 Pharsalus 4K cinematic battle visuals with Kinetic Gold ASS subtitles.",
+  "scene_images": [
+    "pilum_grip_closeup.jpg",
+    "fourth_line_kneeling_ambush.jpg",
+    "roman_pilum_thrust_horses_faceless.jpg",
+    "cavalry_skirmish_dust.jpg",
+    "pompey_fleeing_cavalry.jpg"
+  ],
+  "word_count": 78,
+  "beats": [
+    {
+      "text": "Di Pharsalus, Julius Caesar membalik aturan baku legiun: ia melarang pasukannya melempar lembing pilum.",
+      "image": "pilum_grip_closeup.jpg"
+    },
+    {
+      "text": "Enam kohort rahasia diperintahkan menggenggam erat pilum tegak sebagai tombak tusuk jarak nol melawan kavaleri.",
+      "image": "fourth_line_kneeling_ambush.jpg"
+    },
+    {
+      "text": "Saat benturan terjadi, Caesar memberi perintah dingin untuk tidak menebas kaki kuda, melainkan menusuk ke arah wajah penunggang.",
+      "image": "roman_pilum_thrust_horses_faceless.jpg"
+    },
+    {
+      "text": "Kavaleri muda bangsawan Roma yang terbiasa pamer zirah mengkilap langsung gentar menghadapi ujung besi di depan mata.",
+      "image": "cavalry_skirmish_dust.jpg"
+    },
+    {
+      "text": "Mengenali psikologi lawan membuat senjata sederhana jauh lebih mematikan daripada keunggulan jumlah pasukan!",
+      "image": "pompey_fleeing_cavalry.jpg"
+    }
+  ]
+}

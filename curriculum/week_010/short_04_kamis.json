@@ -1,0 +1,42 @@
+{
+  "short_number": 4,
+  "parent_long_form": "Garis Keempat Rahasia Caesar: Cara Mematahkan 7.000 Kavaleri Pompey di Pharsalus (48 SM)",
+  "channel": "@nashtaktik",
+  "day": "Kamis",
+  "type": "Tactical Discipline",
+  "title": "Lari Lalu Berhenti Mendadak! Disiplin Baja Legiun X Julius Caesar",
+  "target_duration_seconds": 38,
+  "spoken_text": "Di tepi curam Sungai Enipeus, Pompey menyuruh empat puluh lima ribu infantri berdiri diam tak bergerak di posisinya. Ia bertaruh pasukan Julius Caesar akan kehabisan napas saat berlari melintasi lapangan tempur terbuka. Namun di tengah serbuan penuh, para senturion veteran Caesar membaca jebakan itu dan serentak menghentikan lari di tengah medan. Setelah mengatur napas dan merapatkan formasi perisai, barisan segar Caesar menghantam keras lini Pompey yang kaku. Disiplin untuk mengerem di puncak adrenalin adalah pembeda antara pasukan amatir dan mesin perang sejati!",
+  "seamless_loop_target": "Di tepi curam Sungai Enipeus, Pompey menyuruh empat puluh lima ribu infantri berdiri diam tak bergerak di posisinya...",
+  "visual_direction": "1080x1920 1-to-1 Pharsalus 4K cinematic battle visuals with Kinetic Gold ASS subtitles.",
+  "scene_images": [
+    "enipeus_river_flank.jpg",
+    "caesar_triple_line.jpg",
+    "centurions_halt_signal.jpg",
+    "caesar_flanking_attack.jpg",
+    "pharsalus_aftermath_shields.jpg"
+  ],
+  "word_count": 79,
+  "beats": [
+    {
+      "text": "Di tepi curam Sungai Enipeus, Pompey menyuruh empat puluh lima ribu infantri berdiri diam tak bergerak di posisinya.",
+      "image": "enipeus_river_flank.jpg"
+    },
+    {
+      "text": "Ia bertaruh pasukan Julius Caesar akan kehabisan napas saat berlari melintasi lapangan tempur terbuka.",
+      "image": "caesar_triple_line.jpg"
+    },
+    {
+      "text": "Namun di tengah serbuan penuh, para senturion veteran Caesar membaca jebakan itu dan serentak menghentikan lari di tengah medan.",
+      "image": "centurions_halt_signal.jpg"
+    },
+    {
+      "text": "Setelah mengatur napas dan merapatkan formasi perisai, barisan segar Caesar menghantam keras lini Pompey yang kaku.",
+      "image": "caesar_flanking_attack.jpg"
+    },
+    {
+      "text": "Disiplin untuk mengerem di puncak adrenalin adalah pembeda antara pasukan amatir dan mesin perang sejati!",
+      "image": "pharsalus_aftermath_shields.jpg"
+    }
+  ]
+}

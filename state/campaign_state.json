@@ -1,10 +1,10 @@
 {
-  "active_week": 9,
-  "next_short_index": 2,
-  "next_short_day": "selasa",
+  "active_week": 10,
+  "next_short_index": 1,
+  "next_short_day": "senin",
   "total_shorts_published": 41,
-  "total_longs_published": 8,
-  "last_updated": "2026-11-29T05:10:38Z",
+  "total_longs_published": 9,
+  "last_updated": "2026-11-30T01:03:54Z",
   "pipeline_status": {
     "week_001": "COMPLETED",
     "week_002": "COMPLETED",
@@ -14,7 +14,8 @@
     "week_006": "COMPLETED",
     "week_007": "COMPLETED",
     "week_008": "COMPLETED",
-    "week_009": "ACTIVE_PUBLISHING"
+    "week_009": "COMPLETED",
+    "week_010": "ACTIVE_PUBLISHING"
   },
   "week_002_staging": {
     "battle": "Pertempuran Leuctra (371 SM)",
@@ -293,7 +294,7 @@
     }
   },
   "week_009_staging": {
-    "status": "ACTIVE_PUBLISHING",
+    "status": "COMPLETED",
     "long_form": {
       "status": "PUBLISHED",
       "release_tag": "v-week-009-long",
@@ -307,5 +308,24 @@
     "Roman_banners_over_Alesia_valley_bb7859c1.jpg",
     "Roman_legionaries_building_forti…_8a5e7be5.jpg",
     "Roman_legions_marching_along_river_8f5ffb18.jpg"
-  ]
+  ],
+  "week_010_staging": {
+    "battle": "Pertempuran Pharsalus (48 SM)",
+    "status": "ACTIVE_PUBLISHING",
+    "long_form": {
+      "title": "Garis Keempat Rahasia Caesar: Cara Mematahkan 7.000 Kavaleri Pompey di Pharsalus (48 SM)",
+      "duration_sec": 434.08,
+      "beats": 48,
+      "status": "PUBLISHED",
+      "release_tag": "v-week-010-long",
+      "asset_name": "NASH02_Week010_Pharsalus_Master.mp4",
+      "youtube_url": "https://youtu.be/ZfDQrZMNNXA",
+      "youtube_video_id": "ZfDQrZMNNXA"
+    },
+    "shorts": {
+      "count": 6,
+      "status": "ALL_PACKETS_READY",
+      "runner_verified": true
+    }
+  }
 }

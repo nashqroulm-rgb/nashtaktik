@@ -1,0 +1,42 @@
+{
+  "short_number": 1,
+  "parent_long_form": "Garis Keempat Rahasia Caesar: Cara Mematahkan 7.000 Kavaleri Pompey di Pharsalus (48 SM)",
+  "channel": "@nashtaktik",
+  "day": "Senin",
+  "type": "The Fatal Blunder",
+  "title": "Pesta Kemenangan Sebelum Perang: Kesombongan Kubu Pompey di Pharsalus",
+  "target_duration_seconds": 36,
+  "spoken_text": "Di bukit Pharsalus, Pompey memimpin pasukan dua kali lebih besar daripada legiun Julius Caesar. Para senator kubu Pompey bahkan sudah mendirikan paviliun sutra ungu dan menata perjamuan kemenangan. Meja mereka penuh piala emas, piring perak, serta karangan daun salam sebelum pedang sempat dihunus. Mereka memaksa Pompey meninggalkan strategi perang gesekan hanya demi pertempuran terbuka yang cepat. Kesombongan di ruang rapat jauh lebih mematikan daripada jumlah pasukan musuh di medan laga!",
+  "seamless_loop_target": "Di bukit Pharsalus, Pompey memimpin pasukan dua kali lebih besar daripada legiun Julius Caesar...",
+  "visual_direction": "1080x1920 1-to-1 Pharsalus 4K cinematic battle visuals with Kinetic Gold ASS subtitles.",
+  "scene_images": [
+    "camp_duel_hills.jpg",
+    "pompey_luxury_camp.jpg",
+    "pompey_captured_banquet.jpg",
+    "pompey_signet_ring.jpg",
+    "caesar_aftermath_ride.jpg"
+  ],
+  "word_count": 70,
+  "beats": [
+    {
+      "text": "Di bukit Pharsalus, Pompey memimpin pasukan dua kali lebih besar daripada legiun Julius Caesar.",
+      "image": "camp_duel_hills.jpg"
+    },
+    {
+      "text": "Para senator kubu Pompey bahkan sudah mendirikan paviliun sutra ungu dan menata perjamuan kemenangan.",
+      "image": "pompey_luxury_camp.jpg"
+    },
+    {
+      "text": "Meja mereka penuh piala emas, piring perak, serta karangan daun salam sebelum pedang sempat dihunus.",
+      "image": "pompey_captured_banquet.jpg"
+    },
+    {
+      "text": "Mereka memaksa Pompey meninggalkan strategi perang gesekan hanya demi pertempuran terbuka yang cepat.",
+      "image": "pompey_signet_ring.jpg"
+    },
+    {
+      "text": "Kesombongan di ruang rapat jauh lebih mematikan daripada jumlah pasukan musuh di medan laga!",
+      "image": "caesar_aftermath_ride.jpg"
+    }
+  ]
+}
