@@ -62,53 +62,68 @@ KEYWORD_MAP = {
     "meriam": ["artillery", "ballista"],
 }
 
-def select_images_for_scenes(
-    images_dir: Path,
-    sentence_cues: list,
-    day_name: str,
-    packet: dict,
-    previously_used: set | None = None
-) -> list[Path]:
-    available = sorted([f for f in images_dir.glob("*.jpg") if "thumb" not in f.name.lower()])
+def resolve_beats_and_images(images_dir: Path, packet: dict) -> tuple[list[str], list[Path]]:
+    """
+    Resolve 1-to-1 narrative beat texts and explicit visual image paths.
+    Supports unified `beats: [{text, image}, ...]` as well as `spoken_text` + `scene_images`.
+    Rejects missing files or consecutive duplicate visuals.
+    """
+    import re
+    available = {f.name: f for f in images_dir.glob("*.jpg") if "thumb" not in f.name.lower()}
     if not available:
         raise FileNotFoundError(f"No valid images found in {images_dir}")
-        
-    num_scenes = max(len(sentence_cues), 1)
 
-    # Strict Enforcement: Explicit scene_images is mandatory
-    scene_images = packet.get("scene_images")
-    if not scene_images or not isinstance(scene_images, list) or len(scene_images) == 0:
+    beats = packet.get("beats")
+    if isinstance(beats, list) and len(beats) > 0:
+        beat_texts = [str(b["text"]).strip() for b in beats if str(b.get("text", "")).strip()]
+        image_names = [str(b["image"]).strip() for b in beats if str(b.get("image", "")).strip()]
+    else:
+        raw_text = (packet.get("spoken_text") or packet.get("script") or "").strip()
+        beat_texts = [s.strip() for s in re.split(r"(?<=[.!?])\s+", raw_text) if s.strip()]
+        image_names = list(packet.get("scene_images") or [])
+
+    if not beat_texts or not image_names:
         raise ValueError(
-            f"CRITICAL: Explicit 'scene_images' is required in packet '{packet.get('title')}'. "
-            "Automated heuristic guessing is strictly forbidden to prevent visual desync."
+            f"CRITICAL: Missing beat texts ({len(beat_texts)}) or scene_images ({len(image_names)}) "
+            f"in packet '{packet.get('title')}'."
+        )
+    if len(beat_texts) != len(image_names):
+        raise ValueError(
+            f"CRITICAL 1-to-1 MISMATCH in '{packet.get('title')}': "
+            f"{len(beat_texts)} sentences/beats vs {len(image_names)} images."
         )
 
-    explicit_imgs = []
-    for item in scene_images:
+    resolved: list[Path] = []
+    for item in image_names:
         p = images_dir / item
         if p.exists():
-            explicit_imgs.append(p)
+            resolved.append(p)
             continue
-        item_clean = item.lower().replace("…", "").replace(".jpg", "").strip()
-        tokens = [t for t in item_clean.split("_") if t and not t.isdigit() and len(t) > 2]
-        best_match = None
-        best_score = 0
-        for f in available:
-            fn_lower = f.name.lower()
-            matched_tokens = sum(1 for t in tokens if t in fn_lower)
-            if matched_tokens > best_score:
-                best_score = matched_tokens
-                best_match = f
-        if best_match:
-            explicit_imgs.append(best_match)
-        else:
-            raise FileNotFoundError(
-                f"Declared scene image '{item}' not found in {images_dir} for packet '{packet.get('title')}'"
+        # Fallback for legacy ellipsis filenames if exact normalized match wasn't migrated yet
+        if "…" in item or "\u2026" in item:
+            item_clean = item.lower().replace("…", "").replace(".jpg", "").strip()
+            tokens = [t for t in item_clean.split("_") if t and not t.isdigit() and len(t) > 2]
+            best_match, best_score = None, 0
+            for fn, fpath in sorted(available.items()):
+                score = sum(1 for t in tokens if t in fn.lower())
+                if score > best_score:
+                    best_score = score
+                    best_match = fpath
+            if best_match and best_score >= max(2, len(tokens) // 2):
+                resolved.append(best_match)
+                continue
+        raise FileNotFoundError(
+            f"Declared scene image '{item}' not found in {images_dir} for packet '{packet.get('title')}'"
+        )
+
+    for i in range(1, len(resolved)):
+        if resolved[i].name == resolved[i - 1].name:
+            raise ValueError(
+                f"Consecutive duplicate scene image '{resolved[i].name}' at beat {i}/{i+1} "
+                f"in packet '{packet.get('title')}'"
             )
-            
-    while len(explicit_imgs) < num_scenes:
-        explicit_imgs.append(explicit_imgs[-1])
-    return explicit_imgs[:num_scenes]
+
+    return beat_texts, resolved
 
 def run_daily_pipeline(target_day: str | None = None, target_week: int | None = None, dry_run: bool = False):
     import datetime
@@ -134,13 +149,29 @@ def run_daily_pipeline(target_day: str | None = None, target_week: int | None = 
         day_name = target_day.lower()
         short_idx = (days_order.index(day_name) + 1) if day_name in days_order else 1
     else:
-        if cur_weekday in days_map:
+        published_days = set()
+        hist_p = ROOT_DIR / "state" / "publish_history.json"
+        if hist_p.exists():
+            try:
+                for entry in json.loads(hist_p.read_text(encoding="utf-8")):
+                    if entry.get("type") == "short" and entry.get("week") == week_num:
+                        d_val = str(entry.get("day", "")).lower().strip()
+                        if d_val:
+                            published_days.add(d_val)
+            except Exception:
+                pass
+
+        if cur_weekday in days_map and days_map[cur_weekday] not in published_days:
             day_name = days_map[cur_weekday]
             short_idx = cur_weekday + 1
         else:
-            # Sunday or off-schedule fallback
-            day_name = state.get("next_short_day", "senin").lower()
-            short_idx = state.get("next_short_index", 1)
+            # Sunday or calendar weekday already published: pick next unpublished day in active week
+            next_d = state.get("next_short_day", "senin").lower()
+            if next_d in days_order and next_d not in published_days:
+                day_name = next_d
+            else:
+                day_name = next((d for d in days_order if d not in published_days), next_d)
+            short_idx = (days_order.index(day_name) + 1) if day_name in days_order else state.get("next_short_index", 1)
     
     week_dir = ROOT_DIR / "curriculum" / f"week_{week_num:03d}"
     short_packet_file = week_dir / f"short_{short_idx:02d}_{day_name}.json"
@@ -158,8 +189,12 @@ def run_daily_pipeline(target_day: str | None = None, target_week: int | None = 
         packet = json.load(f)
         
     title = packet["title"]
-    spoken_text = packet["spoken_text"]
-    
+    images_dir = week_dir / "images"
+
+    # 1. Resolve 1-to-1 Beat Texts & Explicit Visuals BEFORE TTS
+    beat_texts, selected_imgs = resolve_beats_and_images(images_dir, packet)
+    spoken_text = packet.get("spoken_text") or " ".join(beat_texts)
+
     # Check parent long form link
     long_form_file = week_dir / "long_form.json"
     long_url = None
@@ -176,46 +211,20 @@ def run_daily_pipeline(target_day: str | None = None, target_week: int | None = 
     output_video = temp_dir / f"short_{day_name}_1080x1920.mp4"
     bgm_path = ROOT_DIR / "assets" / "audio" / "The Weight of the Shield.mp3"
     
-    # 1. Generate Voiceover
-    print(f"\n[1/4] Generating Voiceover (EdgeTTS ArdiNeural)...")
-    from generate_voiceover import generate_voiceover
-    sentence_cues = generate_voiceover(spoken_text, str(voice_path))
+    # 2. Generate Per-Beat Synchronized Voiceover (Zero Timing Drift)
+    print(f"\n[1/4] Generating Per-Beat Voiceover (EdgeTTS ArdiNeural, {len(beat_texts)} beats)...")
+    from generate_voiceover import generate_voiceover_per_beat
+    sentence_cues, duration = generate_voiceover_per_beat(beat_texts, str(voice_path), pause_sec=0.28, fps=24)
+    print(f"Voiceover duration: {duration:.2f}s ({len(sentence_cues)} synced beats)")
     
-    # Probe duration
-    res = subprocess.run([
-        "ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(voice_path)
-    ], capture_output=True, text=True, check=True)
-    duration = float(res.stdout.strip())
-    print(f"Voiceover duration: {duration:.2f}s ({len(sentence_cues)} sentences)")
-    
-    # 2. Generate Subtitles
+    # 3. Generate Subtitles locked to exact per-beat timings
     print(f"\n[2/4] Generating Kinetic ASS Subtitles...")
     from generate_subtitles import create_ass_subtitles
     create_ass_subtitles(spoken_text, duration, str(ass_path), sentence_cues=sentence_cues)
     
-    # 3. Select Images for Multi-Scene Short (Anti-Dejavu Tracking)
-    images_dir = week_dir / "images"
+    # 4. Record Images & Build Frame-Locked Scene List (100% 1-to-1 Beat Parity)
     state_key = f"used_images_week_{week_num:03d}"
     used_images_this_week = set(state.get(state_key, []))
-    
-    # Also cross-check publish_history.json to ensure no past images from this week are reused
-    history_file = ROOT_DIR / "state" / "publish_history.json"
-    if history_file.exists():
-        try:
-            with open(history_file, "r", encoding="utf-8") as f:
-                hist_data = json.load(f)
-            for entry in hist_data:
-                if entry.get("type") == "short" and entry.get("week") == week_num:
-                    for im in entry.get("images_used", []):
-                        used_images_this_week.add(im)
-        except Exception:
-            pass
-            
-    selected_imgs = select_images_for_scenes(
-        images_dir, sentence_cues, day_name, packet, previously_used=used_images_this_week
-    )
-    
-    # Record newly selected images to state
     for img in selected_imgs:
         used_images_this_week.add(img.name)
     state[state_key] = sorted(list(used_images_this_week))
@@ -223,16 +232,13 @@ def run_daily_pipeline(target_day: str | None = None, target_week: int | None = 
     scenes = []
     for i, cue in enumerate(sentence_cues):
         img_p = selected_imgs[i]
-        dur = max(cue["end"] - cue["start"], 1.0)
-        # Add small tail cushion to last scene
-        if i == len(sentence_cues) - 1:
-            dur += 1.0
+        dur = float(cue["scene_dur"])
         scenes.append({
             "image": str(img_p),
             "duration": dur,
             "zoom": "in" if i % 2 == 0 else "out"
         })
-        print(f"  Scene {i+1}: {img_p.name} ({dur:.2f}s) -> {cue['text'][:35]}...")
+        print(f"  Scene {i+1}: {img_p.name} ({cue['start']:.2f}s->{cue['start']+dur:.2f}s, {dur:.2f}s) -> {cue['text'][:40]}...")
         
     # 4. Render Modern Multi-Scene Short Video
     print(f"\n[3/4] Rendering Modern Multi-Scene 1080x1920 Video...")

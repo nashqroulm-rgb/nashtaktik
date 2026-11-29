@@ -1,6 +1,6 @@
 {
   "week": 8,
-  "day": "kamis",
+  "day": "Kamis",
   "title": "Parthian Shot & Kavaleri Monster Cataphract!",
   "script": "Inilah kombinasi taktik perang paling mematikan di Asia kuno. Pemanah berkuda ringan Parthia melancarkan Parthian Shot: berpura-pura lari mundur, lalu memutar badan seratus delapan puluh derajat melepaskan panah mematikan menembus mata lawan. Tepat saat formasi perisai Romawi mulai renggang karena panik, muncullah kavaleri berat Cataphract. Ksatria lapis baja penuh dan kuda perang raksasa berzirah sisik besi menghantam dinding perisai legiun dengan tombak kontos empat meter, menusuk dua prajurit sekaligus dalam satu benturan!",
   "hook": "Taktik memanah sambil kabur yang menipu seluruh jenderal Roma!",
@@ -11,5 +11,30 @@
     "#Shorts",
     "#Taktik"
   ],
-  "status": "READY"
+  "status": "READY",
+  "spoken_text": "Inilah kombinasi taktik perang paling mematikan di Asia kuno. Pemanah berkuda ringan Parthia melancarkan Parthian Shot: berpura-pura lari mundur, lalu memutar badan seratus delapan puluh derajat melepaskan panah mematikan menembus mata lawan. Tepat saat formasi perisai Romawi mulai renggang karena panik, muncullah kavaleri berat Cataphract. Ksatria lapis baja penuh dan kuda perang raksasa berzirah sisik besi menghantam dinding perisai legiun dengan tombak kontos empat meter, menusuk dua prajurit sekaligus dalam satu benturan!",
+  "scene_images": [
+    "Parthian_horsemen_riding_through…_84e142c9.jpg",
+    "Horse_archers_shooting_backward_88b7b9af.jpg",
+    "Roman_soldiers_holding_defensive…_bccc2420.jpg",
+    "Cataphract_cavalry_collision_wit…_7a480dca.jpg"
+  ],
+  "beats": [
+    {
+      "text": "Inilah kombinasi taktik perang paling mematikan di Asia kuno.",
+      "image": "Parthian_horsemen_riding_through…_84e142c9.jpg"
+    },
+    {
+      "text": "Pemanah berkuda ringan Parthia melancarkan Parthian Shot: berpura-pura lari mundur, lalu memutar badan seratus delapan puluh derajat melepaskan panah mematikan menembus mata lawan.",
+      "image": "Horse_archers_shooting_backward_88b7b9af.jpg"
+    },
+    {
+      "text": "Tepat saat formasi perisai Romawi mulai renggang karena panik, muncullah kavaleri berat Cataphract.",
+      "image": "Roman_soldiers_holding_defensive…_bccc2420.jpg"
+    },
+    {
+      "text": "Ksatria lapis baja penuh dan kuda perang raksasa berzirah sisik besi menghantam dinding perisai legiun dengan tombak kontos empat meter, menusuk dua prajurit sekaligus dalam satu benturan!",
+      "image": "Cataphract_cavalry_collision_wit…_7a480dca.jpg"
+    }
+  ]
 }

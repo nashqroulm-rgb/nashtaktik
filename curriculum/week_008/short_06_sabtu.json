@@ -1,6 +1,6 @@
 {
   "week": 8,
-  "day": "sabtu",
+  "day": "Sabtu",
   "title": "Emas Cair di Tenggorokan: Akhir Hina Pria Terkaya Roma!",
   "script": "Dengan moral yang hancur lebur dan sisa pasukan yang memberontak, Crassus terpaksa menghadiri perundingan damai jebakan di bawah todongan pedang Surena. Di tengah perdebatan sengit, perkelahian pecah dan Crassus dibantai di tempat oleh prajurit Parthia. Sebagai sindiran paling kejam atas ketamakan hartanya, jenderal Parthia menuangkan emas cair mendidih ke dalam mulut jasad Crassus, berkata: Puaskanlah kini dahagamu akan emas! Dua puluh ribu prajurit Romawi tewas dan tujuh panji Elang Emas Roma dirampas.",
   "hook": "Hukuman paling mengerikan bagi orang paling rakus di muka bumi!",
@@ -11,5 +11,30 @@
     "#Shorts",
     "#SejarahDunia"
   ],
-  "status": "READY"
+  "status": "READY",
+  "spoken_text": "Dengan moral yang hancur lebur dan sisa pasukan yang memberontak, Crassus terpaksa menghadiri perundingan damai jebakan di bawah todongan pedang Surena. Di tengah perdebatan sengit, perkelahian pecah dan Crassus dibantai di tempat oleh prajurit Parthia. Sebagai sindiran paling kejam atas ketamakan hartanya, jenderal Parthia menuangkan emas cair mendidih ke dalam mulut jasad Crassus, berkata: Puaskanlah kini dahagamu akan emas! Dua puluh ribu prajurit Romawi tewas dan tujuh panji Elang Emas Roma dirampas.",
+  "scene_images": [
+    "Roman_army_retreating_across_dunes_50ac07f2.jpg",
+    "Parthian_cavalrymen_holding_lanc…_698fcb1e.jpg",
+    "Coins_and_pitcher_in_sand_531029e3.jpg",
+    "Parthian_horseman_holding_iron_s…_b6576694.jpg"
+  ],
+  "beats": [
+    {
+      "text": "Dengan moral yang hancur lebur dan sisa pasukan yang memberontak, Crassus terpaksa menghadiri perundingan damai jebakan di bawah todongan pedang Surena.",
+      "image": "Roman_army_retreating_across_dunes_50ac07f2.jpg"
+    },
+    {
+      "text": "Di tengah perdebatan sengit, perkelahian pecah dan Crassus dibantai di tempat oleh prajurit Parthia.",
+      "image": "Parthian_cavalrymen_holding_lanc…_698fcb1e.jpg"
+    },
+    {
+      "text": "Sebagai sindiran paling kejam atas ketamakan hartanya, jenderal Parthia menuangkan emas cair mendidih ke dalam mulut jasad Crassus, berkata: Puaskanlah kini dahagamu akan emas!",
+      "image": "Coins_and_pitcher_in_sand_531029e3.jpg"
+    },
+    {
+      "text": "Dua puluh ribu prajurit Romawi tewas dan tujuh panji Elang Emas Roma dirampas.",
+      "image": "Parthian_horseman_holding_iron_s…_b6576694.jpg"
+    }
+  ]
 }

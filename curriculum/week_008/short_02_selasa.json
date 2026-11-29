@@ -1,6 +1,6 @@
 {
   "week": 8,
-  "day": "selasa",
+  "day": "Selasa",
   "title": "Tertipu Pemandu Gurun: Detik-Detik Legiun Roma Kehabisan Air",
   "script": "Raja Armenia telah memohon kepada Crassus untuk melewati jalur pegunungan yang sejuk dan memiliki banyak sumber air. Namun Crassus termakan tipu muslihat seorang kepala suku Arab bernama Ariamnes, mata-mata rahasia Parthia. Pasukan Romawi digiring masuk ke tengah padang pasir tandus tanpa pohon dan tanpa mata air di bawah sengatan matahari empat puluh derajat. Saat dahaga mulai mencekik dan fatamorgana gurun menipu mata prajurit, suara gemuruh misterius mulai terdengar dari balik bukit pasir.",
   "hook": "Satu pengkhianatan kecil yang menyesatkan 40.000 legiun ke jurang maut!",
@@ -11,5 +11,30 @@
     "#Shorts",
     "#Romawi"
   ],
-  "status": "READY"
+  "status": "READY",
+  "spoken_text": "Raja Armenia telah memohon kepada Crassus untuk melewati jalur pegunungan yang sejuk dan memiliki banyak sumber air. Namun Crassus termakan tipu muslihat seorang kepala suku Arab bernama Ariamnes, mata-mata rahasia Parthia. Pasukan Romawi digiring masuk ke tengah padang pasir tandus tanpa pohon dan tanpa mata air di bawah sengatan matahari empat puluh derajat. Saat dahaga mulai mencekik dan fatamorgana gurun menipu mata prajurit, suara gemuruh misterius mulai terdengar dari balik bukit pasir.",
+  "scene_images": [
+    "Roman_army_crossing_Euphrates_river_89be389f.jpg",
+    "Desert_scout_leading_Roman_columns_7f30146d.jpg",
+    "Roman_legionaries_marching_acros…_b341ea03.jpg",
+    "Wind_blowing_across_desert_dunes_b1141580.jpg"
+  ],
+  "beats": [
+    {
+      "text": "Raja Armenia telah memohon kepada Crassus untuk melewati jalur pegunungan yang sejuk dan memiliki banyak sumber air.",
+      "image": "Roman_army_crossing_Euphrates_river_89be389f.jpg"
+    },
+    {
+      "text": "Namun Crassus termakan tipu muslihat seorang kepala suku Arab bernama Ariamnes, mata-mata rahasia Parthia.",
+      "image": "Desert_scout_leading_Roman_columns_7f30146d.jpg"
+    },
+    {
+      "text": "Pasukan Romawi digiring masuk ke tengah padang pasir tandus tanpa pohon dan tanpa mata air di bawah sengatan matahari empat puluh derajat.",
+      "image": "Roman_legionaries_marching_acros…_b341ea03.jpg"
+    },
+    {
+      "text": "Saat dahaga mulai mencekik dan fatamorgana gurun menipu mata prajurit, suara gemuruh misterius mulai terdengar dari balik bukit pasir.",
+      "image": "Wind_blowing_across_desert_dunes_b1141580.jpg"
+    }
+  ]
 }

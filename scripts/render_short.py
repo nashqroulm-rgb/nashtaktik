@@ -24,47 +24,51 @@ def render_scene_clip(
     fps: int = 24
 ) -> str:
     """
-    Renders a single 1080x1920 scene clip:
+    Renders a single 1080x1920 scene clip locked to exact fps frame count:
     - Background: Ambient blurred and darkened expansion of the image
-    - Foreground: 16:9 cinematic window (1040x585) centered at y=460 with gold hairline border
+    - Foreground: 16:9 cinematic window (1040x585) with smooth Ken Burns zoom and gold hairline border
     - Top & Bottom subtle dark gradients for branding and subtitle readability
     """
-    frames = max(int(duration * fps), 2)
-    
-    # Subtle Ken Burns zoom
+    frames = max(int(round(duration * fps)), 2)
+    exact_dur = frames / fps
+
+    # Smooth subtle Ken Burns motion across exact frame count
     if zoom_mode == "in":
-        z_expr = "min(zoom+0.0004,1.06)"
+        z_expr = f"1+0.06*(on/{frames})"
     else:
-        z_expr = "max(1.06-0.0004*on,1.0)"
-        
+        z_expr = f"1.06-0.06*(on/{frames})"
+
     fontfile_opt = ""
     georgia_font = FONTS_DIR / "Georgia.ttf"
     if georgia_font.exists():
         esc_font = georgia_font.resolve().as_posix().replace(":", "\\:")
         fontfile_opt = f"fontfile='{esc_font}':"
-        
+
     filter_complex = (
         f"[0:v]split=2[bg_raw][fg_raw];"
         f"[bg_raw]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
         f"gblur=sigma=30,eq=brightness=-0.35:contrast=1.15[bg];"
-        f"[fg_raw]scale=1040:585,drawbox=x=0:y=0:w=1040:h=585:color=#D4AF37@0.9:t=2[fg];"
-        f"[bg][fg]overlay=x=(W-w)/2:y=460[comp];"
+        f"[fg_raw]trim=end_frame=1,scale=2080:1170:force_original_aspect_ratio=increase,crop=2080:1170,"
+        f"zoompan=z='{z_expr}':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1040x585:fps={fps},"
+        f"setpts=PTS-STARTPTS,drawbox=x=0:y=0:w=1040:h=585:color=#D4AF37@0.9:t=2[fg];"
+        f"[bg][fg]overlay=x=(W-w)/2:y=460:shortest=1[comp];"
         f"[comp]drawbox=x=0:y=0:w=1080:h=220:color=black@0.45:t=fill,"
         f"drawbox=x=0:y=1350:w=1080:h=570:color=black@0.55:t=fill,"
         f"drawtext={fontfile_opt}text='NASH TAKTIK  •  SEJARAH & STRATEGI':fontsize=22:fontcolor=#D4AF37:x=(w-text_w)/2:y=120[vout]"
     )
-    
+
     cmd = [
         "ffmpeg", "-y",
-        "-loop", "1", "-t", str(duration),
+        "-loop", "1", "-r", str(fps), "-t", f"{exact_dur:.6f}",
         "-i", image_path,
         "-filter_complex", filter_complex,
         "-map", "[vout]",
+        "-r", str(fps),
+        "-frames:v", str(frames),
         "-c:v", "libx264",
         "-preset", "ultrafast",
         "-crf", "22",
         "-pix_fmt", "yuv420p",
-        "-t", str(duration),
         output_path
     ]
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -150,6 +154,7 @@ def render_multiscene_short(
         "-c:v", "libx264",
         "-preset", "veryfast",
         "-crf", "21",
+        "-r", str(fps),
         "-pix_fmt", "yuv420p",
         "-c:a", "aac",
         "-b:a", "192k",

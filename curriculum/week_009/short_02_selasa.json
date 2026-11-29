@@ -14,7 +14,29 @@
     "Roman_soldiers_patrolling_defens…_21097468.jpg",
     "Defensive_obstacle_traps_in_mud_377c4a60.jpg",
     "Roman_banners_over_Alesia_valley_bb7859c1.jpg",
-    "Roman_legionaries_building_forti…_8a5e7be5.jpg"
+    "Roman_commander_overlooking_double_walls_alesia.jpg"
   ],
-  "word_count": 84
+  "word_count": 84,
+  "beats": [
+    {
+      "text": "Dalam enam pekan, Julius Caesar memaksa legiunnya membangun keajaiban teknik militer kuno sepanjang tiga puluh tujuh kilometer di sekeliling Alesia.",
+      "image": "Alesia_wooden_rampart_circumvall…_ac986bfd.jpg"
+    },
+    {
+      "text": "Garis dinding pertama menghadap ke dalam untuk mengurung Vercingetorix agar tak satu pun prajurit lolos.",
+      "image": "Roman_soldiers_patrolling_defens…_21097468.jpg"
+    },
+    {
+      "text": "Namun di belakang punggung pasukannya, ranjau duri besi stimuli dan parit berair ditanam menghadapi dinding kedua yang menghadap ke luar.",
+      "image": "Defensive_obstacle_traps_in_mud_377c4a60.jpg"
+    },
+    {
+      "text": "Dengan dua tembok konsentris ini, Caesar mengubah pasukannya sendiri menjadi pemburu sekaligus benteng hidup dari ancaman luar.",
+      "image": "Roman_banners_over_Alesia_valley_bb7859c1.jpg"
+    },
+    {
+      "text": "Strategi tingkat tinggi selalu melindungi punggung sebelum menghantam lawan di depan mata!",
+      "image": "Roman_commander_overlooking_double_walls_alesia.jpg"
+    }
+  ]
 }

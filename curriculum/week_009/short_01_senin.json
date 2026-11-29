@@ -12,9 +12,31 @@
   "scene_images": [
     "Limestone_hillfort_with_campfires_28c31938.jpg",
     "Roman_legions_marching_along_river_8f5ffb18.jpg",
-    "Commander_riding_warhorse_into_b…_aa9251de.jpg",
+    "Caesar_halting_assault_surveying_alesia_cliff.jpg",
     "Roman_legionaries_building_forti…_8a5e7be5.jpg",
     "Roman_banners_over_Alesia_valley_bb7859c1.jpg"
   ],
-  "word_count": 83
+  "word_count": 83,
+  "beats": [
+    {
+      "text": "Delapan puluh ribu prajurit Galia pimpinan Vercingetorix bersembunyi di atas tebing batu Alesia yang nyaris mustahil ditembus serbuan frontal.",
+      "image": "Limestone_hillfort_with_campfires_28c31938.jpg"
+    },
+    {
+      "text": "Di bawah bukit, enam puluh ribu legiun veteran Julius Caesar memandang dinding batu terjal di antara dua sungai yang mengapit lembah.",
+      "image": "Roman_legions_marching_along_river_8f5ffb18.jpg"
+    },
+    {
+      "text": "Caesar menolak membuang nyawa prajuritnya dalam pendakian bunuh diri.",
+      "image": "Caesar_halting_assault_surveying_alesia_cliff.jpg"
+    },
+    {
+      "text": "Sebagai gantinya, ia memerintahkan ribuan legioner menebang hutan untuk membangun penjara kayu raksasa melingkari seluruh kaki bukit.",
+      "image": "Roman_legionaries_building_forti…_8a5e7be5.jpg"
+    },
+    {
+      "text": "Jika musuh terlalu kuat di balik benteng batu, ubah benteng mereka sendiri menjadi kurungan kelaparan yang mencekik!",
+      "image": "Roman_banners_over_Alesia_valley_bb7859c1.jpg"
+    }
+  ]
 }

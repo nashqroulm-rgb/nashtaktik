@@ -1,6 +1,6 @@
 {
   "week": 8,
-  "day": "senin",
+  "day": "Senin",
   "title": "Pria Terkaya di Roma yang Haus Darah: Ambisi Gila Crassus (53 SM)",
   "script": "Marcus Licinius Crassus memiliki segalanya di Roma: ribuan budak, tambang perak, dan kekayaan tanpa batas. Namun ada satu hal yang membuatnya terbakar cemburu: kejayaan militer rekan triumviratnya, Julius Caesar dan Pompey. Di usia enam puluh dua tahun, Crassus mempertaruhkan tujuh legiun terbaik Roma menyeberangi Sungai Efrat menuju Mesopotamia. Ambisi buta akan mahkota penakluk membimbing empat puluh ribu prajuritnya melangkah lurus menuju kuburan padang pasir tak bertuan.",
   "hook": "Pria terkaya di Roma yang menukar seluruh hartanya demi kuburan pasir!",
@@ -11,5 +11,30 @@
     "#Shorts",
     "#NashTaktik"
   ],
-  "status": "READY"
+  "status": "READY",
+  "spoken_text": "Marcus Licinius Crassus memiliki segalanya di Roma: ribuan budak, tambang perak, dan kekayaan tanpa batas. Namun ada satu hal yang membuatnya terbakar cemburu: kejayaan militer rekan triumviratnya, Julius Caesar dan Pompey. Di usia enam puluh dua tahun, Crassus mempertaruhkan tujuh legiun terbaik Roma menyeberangi Sungai Efrat menuju Mesopotamia. Ambisi buta akan mahkota penakluk membimbing empat puluh ribu prajuritnya melangkah lurus menuju kuburan padang pasir tak bertuan.",
+  "scene_images": [
+    "Coins_and_pitcher_in_sand_531029e3.jpg",
+    "Roman_commander_meeting_General_…_132e6303.jpg",
+    "Roman_army_crossing_Euphrates_river_89be389f.jpg",
+    "Roman_legionaries_marching_acros…_b341ea03.jpg"
+  ],
+  "beats": [
+    {
+      "text": "Marcus Licinius Crassus memiliki segalanya di Roma: ribuan budak, tambang perak, dan kekayaan tanpa batas.",
+      "image": "Coins_and_pitcher_in_sand_531029e3.jpg"
+    },
+    {
+      "text": "Namun ada satu hal yang membuatnya terbakar cemburu: kejayaan militer rekan triumviratnya, Julius Caesar dan Pompey.",
+      "image": "Roman_commander_meeting_General_…_132e6303.jpg"
+    },
+    {
+      "text": "Di usia enam puluh dua tahun, Crassus mempertaruhkan tujuh legiun terbaik Roma menyeberangi Sungai Efrat menuju Mesopotamia.",
+      "image": "Roman_army_crossing_Euphrates_river_89be389f.jpg"
+    },
+    {
+      "text": "Ambisi buta akan mahkota penakluk membimbing empat puluh ribu prajuritnya melangkah lurus menuju kuburan padang pasir tak bertuan.",
+      "image": "Roman_legionaries_marching_acros…_b341ea03.jpg"
+    }
+  ]
 }

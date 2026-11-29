@@ -1,6 +1,6 @@
 {
   "week": 8,
-  "day": "jumat",
+  "day": "Jumat",
   "title": "Pengorbanan Tragis Kavaleri Galia Publius Crassus",
   "script": "Melihat ayahnya terkunci dalam kepungan maut, putra Crassus, Publius, memimpin seribu tiga ratus kavaleri Galia pilihan melancarkan serangan terobosan berani mati. Kavaleri Parthia berpura-pura mundur memancing Publius menjauh dari pasukan utama hingga terisolasi total di atas bukit pasir terjal. Dikelilingi oleh kavaleri Cataphract dan dihujani panah tanpa ampun, prajurit Galia bertarung hingga tetes darah penghabisan. Saat senja tiba, kepala Publius dipancung dan ditancapkan di ujung tombak, diarak di depan mata ayahnya sendiri.",
   "hook": "Tragedi seorang putra yang bertarung demi menyelamatkan sang ayah!",
@@ -10,5 +10,30 @@
     "#SejarahDunia",
     "#Shorts"
   ],
-  "status": "READY"
+  "status": "READY",
+  "spoken_text": "Melihat ayahnya terkunci dalam kepungan maut, putra Crassus, Publius, memimpin seribu tiga ratus kavaleri Galia pilihan melancarkan serangan terobosan berani mati. Kavaleri Parthia berpura-pura mundur memancing Publius menjauh dari pasukan utama hingga terisolasi total di atas bukit pasir terjal. Dikelilingi oleh kavaleri Cataphract dan dihujani panah tanpa ampun, prajurit Galia bertarung hingga tetes darah penghabisan. Saat senja tiba, kepala Publius dipancung dan ditancapkan di ujung tombak, diarak di depan mata ayahnya sendiri.",
+  "scene_images": [
+    "Cavalry_charging_through_desert_…_8ba3bdd4.jpg",
+    "Parthian_horse_archers_galloping_134e0a28.jpg",
+    "Soldiers_making_desperate_final_…_8929f72e.jpg",
+    "Parthian_cavalrymen_carrying_Rom…_ae7ec4ba.jpg"
+  ],
+  "beats": [
+    {
+      "text": "Melihat ayahnya terkunci dalam kepungan maut, putra Crassus, Publius, memimpin seribu tiga ratus kavaleri Galia pilihan melancarkan serangan terobosan berani mati.",
+      "image": "Cavalry_charging_through_desert_…_8ba3bdd4.jpg"
+    },
+    {
+      "text": "Kavaleri Parthia berpura-pura mundur memancing Publius menjauh dari pasukan utama hingga terisolasi total di atas bukit pasir terjal.",
+      "image": "Parthian_horse_archers_galloping_134e0a28.jpg"
+    },
+    {
+      "text": "Dikelilingi oleh kavaleri Cataphract dan dihujani panah tanpa ampun, prajurit Galia bertarung hingga tetes darah penghabisan.",
+      "image": "Soldiers_making_desperate_final_…_8929f72e.jpg"
+    },
+    {
+      "text": "Saat senja tiba, kepala Publius dipancung dan ditancapkan di ujung tombak, diarak di depan mata ayahnya sendiri.",
+      "image": "Parthian_cavalrymen_carrying_Rom…_ae7ec4ba.jpg"
+    }
+  ]
 }

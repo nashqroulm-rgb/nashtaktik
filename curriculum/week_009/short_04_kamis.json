@@ -16,5 +16,27 @@
     "Cavalry_reinforcing_breached_ram…_341e6fb6.jpg",
     "Cavalry_attacking_columns_outsid…_996ada4d.jpg"
   ],
-  "word_count": 75
+  "word_count": 75,
+  "beats": [
+    {
+      "text": "Dari balik pegunungan barat, seperempat juta pasukan bantuan Galia tiba mengguncang lembah Alesia untuk menghancurkan Caesar.",
+      "image": "Warriors_emerging_over_ridge_hor…_523432ed.jpg"
+    },
+    {
+      "text": "Genderang perang berdentum dari dua arah sekaligus saat Vercingetorix menyerbu dari dalam dan pasukan bantuan menggempur dinding luar.",
+      "image": "Gallic_warriors_attacking_Roman_…_6b001460.jpg"
+    },
+    {
+      "text": "Enam puluh ribu prajurit Romawi terpaksa bertarung saling memunggungi di dalam koridor kayu sempit.",
+      "image": "Roman_legionaries_repelling_sieg…_f9ae7fa0.jpg"
+    },
+    {
+      "text": "Kavaleri cadangan berpacu di sepanjang lorong tembok demi menambal setiap sektor yang nyaris jebol diterjang tangga kepung.",
+      "image": "Cavalry_reinforcing_breached_ram…_341e6fb6.jpg"
+    },
+    {
+      "text": "Hanya disiplin formasi yang memisahkan kemenangan sejarah dari pembantaian total!",
+      "image": "Cavalry_attacking_columns_outsid…_996ada4d.jpg"
+    }
+  ]
 }
