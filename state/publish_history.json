@@ -2755,5 +2755,75 @@
         ]
       }
     }
+  },
+  {
+    "type": "short",
+    "week": 9,
+    "short_number": 1,
+    "day": "Senin",
+    "title": "Benteng Tebing Mustahil: Mengapa Caesar Menolak Menyerbu Alesia (52 SM)",
+    "images_used": [
+      "Limestone_hillfort_with_campfires_28c31938.jpg",
+      "Roman_legions_marching_along_river_8f5ffb18.jpg",
+      "Commander_riding_warhorse_into_b\u2026_aa9251de.jpg",
+      "Roman_legionaries_building_forti\u2026_8a5e7be5.jpg",
+      "Roman_banners_over_Alesia_valley_bb7859c1.jpg"
+    ],
+    "published_at": "2026-11-29 05:10:38",
+    "platforms": {
+      "youtube": {
+        "ok": true,
+        "videoId": "l3pNRtAN57k",
+        "url": "https://youtube.com/shorts/l3pNRtAN57k"
+      },
+      "zernio": {
+        "ok": true,
+        "postId": "6b0bb3ca9cb4feff4012f0a5",
+        "platforms": [
+          {
+            "_id": "6b0bb3cb9cb4feff4012f0a6",
+            "platform": "tiktok",
+            "accountId": {
+              "_id": "6abbb2e6694b468f723ea3a4",
+              "platform": "tiktok",
+              "username": "nashtaktik",
+              "displayName": "nashtaktik",
+              "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/8b2916931b0269cc0f7acb6027c211a9~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=353a78b6&x-expires=1796014800&x-signature=hsSWIFh5n3TRpT4OjXyrhuupbxE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-11-29T05:10:34.856Z",
+            "platformSpecificData": {
+              "tiktokUploadTimeoutAt": "2026-11-29T05:10:37.078Z",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7713455867231963143"
+            },
+            "status": "uploading",
+            "publishAttempts": 1,
+            "contentHash": "3f161b9912d5dad8955068361b878a3f"
+          },
+          {
+            "_id": "6b0bb3cb9cb4feff4012f0a7",
+            "platform": "instagram",
+            "accountId": {
+              "_id": "6abbb38ad9cc457b83f314fc",
+              "platform": "instagram",
+              "username": "nashtaktik",
+              "displayName": "nash taktik dan strategy",
+              "profilePicture": "https://scontent-mad1-1.cdninstagram.com/v/t51.82787-19/825324029_18120061162813913_2401765876669049141_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP1xMTHZ_eqAGWBAADVpg-hWyVQhbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=zJTm4FDJ3ZUQ7kNvwHlz9YF&_nc_oc=AdqXrXQaCX0WsvolhvDZ2TM7xa-lyx2o_GAArvowpxpACvfYyqvQFupl3aVjPruofmk&_nc_zt=24&_nc_ht=scontent-mad1-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ei9Y9kNYWF4IxqfL9XimfQ&_nc_tpa=Q5bMBQKBwoAea_TY-yRTKOwB9qU6dQ60qEszNS6ifeB2JhbfUVmxfcT_zZgyAJbD1VvDuscs-CyWzouVgg&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQXRqMjZ2HBabifOFC0S05FGqqguHykaRrW6Bb2UAfGvGw&oe=6B104C51",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-11-29T05:10:34.856Z",
+            "status": "processing",
+            "publishAttempts": 1,
+            "contentHash": "155fb5bdb77e1000ef3958c5c984e1e0"
+          }
+        ]
+      }
+    }
   }
 ]

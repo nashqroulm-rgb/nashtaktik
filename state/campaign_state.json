@@ -1,10 +1,10 @@
 {
   "active_week": 9,
-  "next_short_index": 1,
-  "next_short_day": "senin",
-  "total_shorts_published": 40,
+  "next_short_index": 2,
+  "next_short_day": "selasa",
+  "total_shorts_published": 41,
   "total_longs_published": 8,
-  "last_updated": "2026-11-22T01:27:49Z",
+  "last_updated": "2026-11-29T05:10:38Z",
   "pipeline_status": {
     "week_001": "COMPLETED",
     "week_002": "COMPLETED",
@@ -300,5 +300,12 @@
       "asset_name": "NASH02_Week009_Alesia_Master.mp4",
       "size_mb": 95.66
     }
-  }
+  },
+  "used_images_week_009": [
+    "Commander_riding_warhorse_into_b\u2026_aa9251de.jpg",
+    "Limestone_hillfort_with_campfires_28c31938.jpg",
+    "Roman_banners_over_Alesia_valley_bb7859c1.jpg",
+    "Roman_legionaries_building_forti\u2026_8a5e7be5.jpg",
+    "Roman_legions_marching_along_river_8f5ffb18.jpg"
+  ]
 }
