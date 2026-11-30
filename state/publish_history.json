@@ -2825,5 +2825,75 @@
         ]
       }
     }
+  },
+  {
+    "type": "short",
+    "week": 10,
+    "short_number": 1,
+    "day": "Senin",
+    "title": "Pesta Kemenangan Sebelum Perang: Kesombongan Kubu Pompey di Pharsalus",
+    "images_used": [
+      "camp_duel_hills.jpg",
+      "pompey_luxury_camp.jpg",
+      "pompey_captured_banquet.jpg",
+      "pompey_signet_ring.jpg",
+      "caesar_aftermath_ride.jpg"
+    ],
+    "published_at": "2026-11-30 02:52:39",
+    "platforms": {
+      "youtube": {
+        "ok": true,
+        "videoId": "5vkWh-jZFyE",
+        "url": "https://youtube.com/shorts/5vkWh-jZFyE"
+      },
+      "zernio": {
+        "ok": true,
+        "postId": "6b0ce4f4388a239fe3e9bc83",
+        "platforms": [
+          {
+            "_id": "6b0ce4f5388a239fe3e9bc87",
+            "platform": "tiktok",
+            "accountId": {
+              "_id": "6abbb2e6694b468f723ea3a4",
+              "platform": "tiktok",
+              "username": "nashtaktik",
+              "displayName": "nashtaktik",
+              "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/8b2916931b0269cc0f7acb6027c211a9~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=e83b9b17&x-expires=1796104800&x-signature=%2F4UpEJWRW%2BA3hLX87H5Ee5uaV8Y%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my2",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-11-30T02:52:36.537Z",
+            "platformSpecificData": {
+              "tiktokUploadTimeoutAt": "2026-11-30T02:52:38.954Z",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7713791568796305415"
+            },
+            "status": "uploading",
+            "publishAttempts": 1,
+            "contentHash": "7338767c6594bbe241d7611bfdba0a7e"
+          },
+          {
+            "_id": "6b0ce4f5388a239fe3e9bc88",
+            "platform": "instagram",
+            "accountId": {
+              "_id": "6abbb38ad9cc457b83f314fc",
+              "platform": "instagram",
+              "username": "nashtaktik",
+              "displayName": "nash taktik dan strategy",
+              "profilePicture": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-19/825324029_18120061162813913_2401765876669049141_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP1xMTHZ_eqAGWBAADVpg-hWyVQhbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=vCak-Kd_6bwQ7kNvwF_8SN-&_nc_oc=AdqTeSnB2-LoPwtb5c7AiaROFxAa9AgGS8sszPxZVW5suuNRiYkx_zcUNXtvgufDE5k&_nc_zt=24&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=f2JBhh5uK-0g27LyFuRW3w&_nc_tpa=Q5bMBQIvOu3u1LdRNR_EuWt9qydqYADl_3s_sP4HXVn0AZrO4nfagLBwECKgU2ZPmgTFe_pSJJUV6HYdJw&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVnMacY3kDcj-pfwDVVaBhUAiCTxA3LjWii_CJFQfrJnw&oe=6B119DD1",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-11-30T02:52:36.537Z",
+            "status": "processing",
+            "publishAttempts": 1,
+            "contentHash": "9a8b5fe4474c233a252ce7054929cd40"
+          }
+        ]
+      }
+    }
   }
 ]
