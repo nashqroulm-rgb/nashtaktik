@@ -2895,5 +2895,75 @@
         ]
       }
     }
+  },
+  {
+    "type": "short",
+    "week": 10,
+    "short_number": 2,
+    "day": "Selasa",
+    "title": "Garis Keempat Rahasia: Trik Julius Caesar Mematahkan 7.000 Kavaleri",
+    "images_used": [
+      "caesar_triple_line.jpg",
+      "soldiers_hidden_behind_cavalry.jpg",
+      "cavalry_advance_plain.jpg",
+      "fourth_line_kneeling_ambush.jpg",
+      "pompey_fleeing_cavalry.jpg"
+    ],
+    "published_at": "2026-12-01 10:06:39",
+    "platforms": {
+      "youtube": {
+        "ok": true,
+        "videoId": "fKrvNYipiro",
+        "url": "https://youtube.com/shorts/fKrvNYipiro"
+      },
+      "zernio": {
+        "ok": true,
+        "postId": "6b0e9c2b0551f244610a3e55",
+        "platforms": [
+          {
+            "_id": "6b0e9c2c0551f244610a3e5d",
+            "platform": "tiktok",
+            "accountId": {
+              "_id": "6abbb2e6694b468f723ea3a4",
+              "platform": "tiktok",
+              "username": "nashtaktik",
+              "displayName": "nashtaktik",
+              "profilePicture": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/8b2916931b0269cc0f7acb6027c211a9~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=14e63fd0&x-expires=1796274000&x-signature=DM0Qw3q%2BL6AR3wBrVqH0zAxmJVg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-12-01T10:06:35.691Z",
+            "platformSpecificData": {
+              "tiktokUploadTimeoutAt": "2026-12-01T10:06:38.331Z",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7714274775015163905"
+            },
+            "status": "uploading",
+            "publishAttempts": 1,
+            "contentHash": "d2a799b2b267db14b34170e653f64935"
+          },
+          {
+            "_id": "6b0e9c2c0551f244610a3e5e",
+            "platform": "instagram",
+            "accountId": {
+              "_id": "6abbb38ad9cc457b83f314fc",
+              "platform": "instagram",
+              "username": "nashtaktik",
+              "displayName": "nash taktik dan strategy",
+              "profilePicture": "https://scontent-mad1-1.cdninstagram.com/v/t51.82787-19/825324029_18120061162813913_2401765876669049141_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP1xMTHZ_eqAGWBAADVpg-hWyVQhbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=vCak-Kd_6bwQ7kNvwGVOYtQ&_nc_oc=AdqOgHT-g_bzaWMZ-qemCxtlDLeyZfagC6OpEs134qqcCgOIMW1Gjrtm8Miu1vVBX2Q&_nc_zt=24&_nc_ht=scontent-mad1-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=DnfCTepgb5ndQRDRdBLrAw&_nc_tpa=Q5bMBQKZWis5NB9cj6IQQHYKhVG8XY8awpXQXpfKR3bNggEJNiWq9b3rN5C7YL0IXLga8NZyKD8_NX8pow&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVKM88XH4Qes0xna5hmi4ZZID-QaqnuOwVC3ZKID7oRLA&oe=6B1440D1",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-12-01T10:06:35.691Z",
+            "status": "processing",
+            "publishAttempts": 1,
+            "contentHash": "82fcd66e9e7a784459c347ab8b226aed"
+          }
+        ]
+      }
+    }
   }
 ]
