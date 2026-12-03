@@ -1,10 +1,10 @@
 {
   "active_week": 10,
-  "next_short_index": 4,
-  "next_short_day": "kamis",
-  "total_shorts_published": 44,
+  "next_short_index": 6,
+  "next_short_day": "sabtu",
+  "total_shorts_published": 45,
   "total_longs_published": 9,
-  "last_updated": "2026-12-02T16:57:35Z",
+  "last_updated": "2026-12-03T21:06:53Z",
   "pipeline_status": {
     "week_001": "COMPLETED",
     "week_002": "COMPLETED",
@@ -330,6 +330,7 @@
   },
   "used_images_week_010": [
     "caesar_aftermath_ride.jpg",
+    "caesar_flanking_attack.jpg",
     "caesar_triple_line.jpg",
     "camp_duel_hills.jpg",
     "cavalry_advance_plain.jpg",
@@ -340,6 +341,7 @@
     "pompey_fleeing_cavalry.jpg",
     "pompey_luxury_camp.jpg",
     "pompey_signet_ring.jpg",
+    "pompey_watching_collapse.jpg",
     "roman_pilum_thrust_horses_faceless.jpg",
     "soldiers_hidden_behind_cavalry.jpg"
   ]
