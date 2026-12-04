@@ -1,10 +1,10 @@
 {
   "active_week": 10,
-  "next_short_index": 6,
-  "next_short_day": "sabtu",
-  "total_shorts_published": 45,
+  "next_short_index": 7,
+  "next_short_day": "senin",
+  "total_shorts_published": 46,
   "total_longs_published": 9,
-  "last_updated": "2026-12-03T21:06:53Z",
+  "last_updated": "2026-12-04T10:45:47Z",
   "pipeline_status": {
     "week_001": "COMPLETED",
     "week_002": "COMPLETED",
@@ -335,7 +335,9 @@
     "camp_duel_hills.jpg",
     "cavalry_advance_plain.jpg",
     "cavalry_skirmish_dust.jpg",
+    "enipeus_river_flank.jpg",
     "fourth_line_kneeling_ambush.jpg",
+    "pharsalus_aftermath_shields.jpg",
     "pilum_grip_closeup.jpg",
     "pompey_captured_banquet.jpg",
     "pompey_fleeing_cavalry.jpg",
@@ -343,6 +345,7 @@
     "pompey_signet_ring.jpg",
     "pompey_watching_collapse.jpg",
     "roman_pilum_thrust_horses_faceless.jpg",
-    "soldiers_hidden_behind_cavalry.jpg"
+    "soldiers_hidden_behind_cavalry.jpg",
+    "surrender_aftermath_hillside.jpg"
   ]
 }
