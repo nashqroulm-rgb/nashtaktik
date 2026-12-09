@@ -1,10 +1,10 @@
 {
   "active_week": 10,
-  "next_short_index": 7,
-  "next_short_day": "senin",
-  "total_shorts_published": 49,
+  "next_short_index": 2,
+  "next_short_day": "selasa",
+  "total_shorts_published": 50,
   "total_longs_published": 9,
-  "last_updated": "2026-12-08T07:14:40Z",
+  "last_updated": "2026-12-09T06:00:13Z",
   "pipeline_status": {
     "week_001": "COMPLETED",
     "week_002": "COMPLETED",
