@@ -1,10 +1,10 @@
 {
   "active_week": 10,
-  "next_short_index": 4,
-  "next_short_day": "kamis",
-  "total_shorts_published": 52,
+  "next_short_index": 5,
+  "next_short_day": "jumat",
+  "total_shorts_published": 53,
   "total_longs_published": 9,
-  "last_updated": "2026-12-11T11:02:35Z",
+  "last_updated": "2026-12-12T11:21:36Z",
   "pipeline_status": {
     "week_001": "COMPLETED",
     "week_002": "COMPLETED",
