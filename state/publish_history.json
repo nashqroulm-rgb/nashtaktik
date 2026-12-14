@@ -3665,5 +3665,75 @@
         ]
       }
     }
+  },
+  {
+    "type": "short",
+    "week": 10,
+    "short_number": 5,
+    "day": "Jumat",
+    "title": "Detik Pompey Membisu di Kemah dan Runtuhnya Moral Pasukan Senat",
+    "images_used": [
+      "cavalry_advance_plain.jpg",
+      "caesar_flanking_attack.jpg",
+      "pompey_watching_collapse.jpg",
+      "pompey_captured_banquet.jpg",
+      "pompey_signet_ring.jpg"
+    ],
+    "published_at": "2026-12-14 09:38:51",
+    "platforms": {
+      "youtube": {
+        "ok": true,
+        "videoId": "MIrs7dtcWDc",
+        "url": "https://youtube.com/shorts/MIrs7dtcWDc"
+      },
+      "zernio": {
+        "ok": true,
+        "postId": "6b1fb92794e99960fb285136",
+        "platforms": [
+          {
+            "_id": "6b1fb92894e99960fb28513c",
+            "platform": "tiktok",
+            "accountId": {
+              "_id": "6abbb2e6694b468f723ea3a4",
+              "platform": "tiktok",
+              "username": "nashtaktik",
+              "displayName": "nashtaktik",
+              "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/8b2916931b0269cc0f7acb6027c211a9~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=44a12f92&x-expires=1797400800&x-signature=X3TZCA9EOuL2nS3zuuIK8z6ZJCE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-12-14T09:38:47.497Z",
+            "platformSpecificData": {
+              "tiktokUploadTimeoutAt": "2026-12-14T09:38:50.365Z",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7719091393020479540"
+            },
+            "status": "uploading",
+            "publishAttempts": 1,
+            "contentHash": "2dca3ba86af1c53b353a96f62b0480c6"
+          },
+          {
+            "_id": "6b1fb92894e99960fb28513d",
+            "platform": "instagram",
+            "accountId": {
+              "_id": "6abbb38ad9cc457b83f314fc",
+              "platform": "instagram",
+              "username": "nashtaktik",
+              "displayName": "nash taktik dan strategy",
+              "profilePicture": "https://scontent-bru2-1.cdninstagram.com/v/t51.82787-19/825324029_18120061162813913_2401765876669049141_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP1xMTHZ_eqAGWBAADVpg-hWyVQhbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=KxSOcpwAp68Q7kNvwGkPXij&_nc_oc=AdovTkQwZzZjeJJHAMsGCUvuGp6jZjcdZiNcwowvlfhCA40qk2tsqhpyFARSv6oGbM8&_nc_zt=24&_nc_ht=scontent-bru2-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=pP2DTNGUNjS-yoPh5Mkq6Q&_nc_tpa=Q5bMBQLfBGj2WQ4wxHn2DruOENlb5p188ZJg-oKJLf4_wWn17y52Vwt94g0MkfzWXF2PFE2BdIIdYcvBrQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWdBXN9AUAp_YAtzTH0Zh8nKym1dv2E3SSM3aHEITi1_w&oe=6B256451",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-12-14T09:38:47.497Z",
+            "status": "processing",
+            "publishAttempts": 1,
+            "contentHash": "6ec45752c072185b356deec321b2f1c8"
+          }
+        ]
+      }
+    }
   }
 ]
