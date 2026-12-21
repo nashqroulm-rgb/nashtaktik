@@ -1,10 +1,10 @@
 {
   "active_week": 10,
-  "next_short_index": 5,
-  "next_short_day": "jumat",
-  "total_shorts_published": 59,
+  "next_short_index": 6,
+  "next_short_day": "sabtu",
+  "total_shorts_published": 60,
   "total_longs_published": 9,
-  "last_updated": "2026-12-19T00:49:36Z",
+  "last_updated": "2026-12-21T00:36:25Z",
   "pipeline_status": {
     "week_001": "COMPLETED",
     "week_002": "COMPLETED",
