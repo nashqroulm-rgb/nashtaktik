@@ -4155,5 +4155,75 @@
         ]
       }
     }
+  },
+  {
+    "type": "short",
+    "week": 10,
+    "short_number": 6,
+    "day": "Sabtu",
+    "title": "24.000 Tawanan Diampuni: Mengapa Pharsalus Menjadikan Caesar Penguasa Roma",
+    "images_used": [
+      "enipeus_river_flank.jpg",
+      "surrender_aftermath_hillside.jpg",
+      "caesar_aftermath_ride.jpg",
+      "camp_duel_hills.jpg",
+      "pharsalus_aftermath_shields.jpg"
+    ],
+    "published_at": "2026-12-22 02:49:36",
+    "platforms": {
+      "youtube": {
+        "ok": true,
+        "videoId": "_aOyTXeBGNg",
+        "url": "https://youtube.com/shorts/_aOyTXeBGNg"
+      },
+      "zernio": {
+        "ok": true,
+        "postId": "6b29e53bfcd496e173000df8",
+        "platforms": [
+          {
+            "_id": "6b29e53cfcd496e173000dfc",
+            "platform": "tiktok",
+            "accountId": {
+              "_id": "6abbb2e6694b468f723ea3a4",
+              "platform": "tiktok",
+              "username": "nashtaktik",
+              "displayName": "nashtaktik",
+              "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/8b2916931b0269cc0f7acb6027c211a9~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=a52e8a0f&x-expires=1798002000&x-signature=1q3M5hvoPPl%2F3SiUFdzlbOpSCug%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-12-22T02:49:31.315Z",
+            "platformSpecificData": {
+              "tiktokUploadTimeoutAt": "2026-12-22T02:49:35.580Z",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7721954692598712326"
+            },
+            "status": "uploading",
+            "publishAttempts": 1,
+            "contentHash": "a2c3ea86859a1b38f69953485047d7a7"
+          },
+          {
+            "_id": "6b29e53cfcd496e173000dfd",
+            "platform": "instagram",
+            "accountId": {
+              "_id": "6abbb38ad9cc457b83f314fc",
+              "platform": "instagram",
+              "username": "nashtaktik",
+              "displayName": "nash taktik dan strategy",
+              "profilePicture": "https://scontent-yyz1-1.cdninstagram.com/v/t51.82787-19/825324029_18120061162813913_2401765876669049141_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP1xMTHZ_eqAGWBAADVpg-hWyVQhbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=vyiTlC_VENAQ7kNvwHP1ZvB&_nc_oc=AdroRUuQwHaTot0-JB7icDDgooSFO4lXoPyjiL9gNpUAqCxpYKsoeiEV7KzJDxF6LX4&_nc_zt=24&_nc_ht=scontent-yyz1-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=-apG81Uc_5KDEnyyDa7DhA&_nc_tpa=Q5bMBQJd_UlsZTYiJild18qTnS3Z5kI2-qBo66Desfc8NnR-xA5TAOGEU8EFluo4EZwcAzgpfCl2BNw1pA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQX_2opslQFoyCsXbMWleCOUg-miHD7iFHaITLtigPLzAQ&oe=6B2E9ED1",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-12-22T02:49:31.315Z",
+            "status": "processing",
+            "publishAttempts": 1,
+            "contentHash": "624a4af588a34093a7c69422c7d0ea7b"
+          }
+        ]
+      }
+    }
   }
 ]
