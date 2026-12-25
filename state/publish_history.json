@@ -4365,5 +4365,75 @@
         ]
       }
     }
+  },
+  {
+    "type": "short",
+    "week": 10,
+    "short_number": 3,
+    "day": "Rabu",
+    "title": "Feri Faciem! Perintah Brutal Caesar Menggunakan Pilum Sebagai Tombak",
+    "images_used": [
+      "pilum_grip_closeup.jpg",
+      "fourth_line_kneeling_ambush.jpg",
+      "roman_pilum_thrust_horses_faceless.jpg",
+      "cavalry_skirmish_dust.jpg",
+      "pompey_fleeing_cavalry.jpg"
+    ],
+    "published_at": "2026-12-25 01:33:25",
+    "platforms": {
+      "youtube": {
+        "ok": true,
+        "videoId": "S1AXjjxG-AU",
+        "url": "https://youtube.com/shorts/S1AXjjxG-AU"
+      },
+      "zernio": {
+        "ok": true,
+        "postId": "6b2dc7e166a45efbd3ea5b63",
+        "platforms": [
+          {
+            "_id": "6b2dc7e166a45efbd3ea5b64",
+            "platform": "tiktok",
+            "accountId": {
+              "_id": "6abbb2e6694b468f723ea3a4",
+              "platform": "tiktok",
+              "username": "nashtaktik",
+              "displayName": "nashtaktik",
+              "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/8b2916931b0269cc0f7acb6027c211a9~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=5b600030&x-expires=1798264800&x-signature=AEXPVX0P7WZYmPYCwp08uuunKYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-12-25T01:33:21.187Z",
+            "platformSpecificData": {
+              "tiktokUploadTimeoutAt": "2026-12-25T01:33:23.957Z",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7723048443303790593"
+            },
+            "status": "uploading",
+            "publishAttempts": 1,
+            "contentHash": "2ced7dede1548f24c5dfa3f9aa6a9161"
+          },
+          {
+            "_id": "6b2dc7e166a45efbd3ea5b65",
+            "platform": "instagram",
+            "accountId": {
+              "_id": "6abbb38ad9cc457b83f314fc",
+              "platform": "instagram",
+              "username": "nashtaktik",
+              "displayName": "nash taktik dan strategy",
+              "profilePicture": "https://scontent-zrh1-1.cdninstagram.com/v/t51.82787-19/825324029_18120061162813913_2401765876669049141_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP1xMTHZ_eqAGWBAADVpg-hWyVQhbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=28BEY0GfLe4Q7kNvwGbGwBs&_nc_oc=Adrcc98so3K8pP-IDLQHnqrgXoDhUU5qCZ4FXe45socYsTGRTjy_Zcy5boAS7u98xEU&_nc_zt=24&_nc_ht=scontent-zrh1-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qacNFDPC3TKa5QWZoKOG-Q&_nc_tpa=Q5bMBQJmRSTORhXLF291YJkVToCi6F2Sp-QEJt8xmdGADs-sKLHuZYec1vwH8R_wHB_T-UVnfpj1UqV7QA&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWoilcFSZ-JRsUqM8br_x8cd619V3pmObAzDNUOOxQG_Q&oe=6B329351",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2026-12-25T01:33:21.187Z",
+            "status": "processing",
+            "publishAttempts": 1,
+            "contentHash": "bad9816d936b4c82733ed15a347de2a3"
+          }
+        ]
+      }
+    }
   }
 ]
