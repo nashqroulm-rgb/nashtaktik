@@ -4855,5 +4855,75 @@
         ]
       }
     }
+  },
+  {
+    "type": "short",
+    "week": 10,
+    "short_number": 4,
+    "day": "Kamis",
+    "title": "Lari Lalu Berhenti Mendadak! Disiplin Baja Legiun X Julius Caesar",
+    "images_used": [
+      "enipeus_river_flank.jpg",
+      "caesar_triple_line.jpg",
+      "centurions_halt_signal.jpg",
+      "caesar_flanking_attack.jpg",
+      "pharsalus_aftermath_shields.jpg"
+    ],
+    "published_at": "2027-01-02 02:08:23",
+    "platforms": {
+      "youtube": {
+        "ok": true,
+        "videoId": "PhTnBQ6w0dM",
+        "url": "https://youtube.com/shorts/PhTnBQ6w0dM"
+      },
+      "zernio": {
+        "ok": true,
+        "postId": "6b385c135ba4f1ac1646de8b",
+        "platforms": [
+          {
+            "_id": "6b385c145ba4f1ac1646de98",
+            "platform": "tiktok",
+            "accountId": {
+              "_id": "6abbb2e6694b468f723ea3a4",
+              "platform": "tiktok",
+              "username": "nashtaktik",
+              "displayName": "nashtaktik",
+              "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/8b2916931b0269cc0f7acb6027c211a9~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=c93733a9&x-expires=1798952400&x-signature=e2hkWqdhPOKshvpTnu18BAhWkuU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=sg1",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2027-01-02T02:08:19.959Z",
+            "platformSpecificData": {
+              "tiktokUploadTimeoutAt": "2027-01-02T02:08:22.841Z",
+              "tiktokBusinessPublishId": "v_pub_url~v2.7726026116314335233"
+            },
+            "status": "uploading",
+            "publishAttempts": 1,
+            "contentHash": "5df47c75e1e0ef9f80b684fa5b4aeddf"
+          },
+          {
+            "_id": "6b385c145ba4f1ac1646de99",
+            "platform": "instagram",
+            "accountId": {
+              "_id": "6abbb38ad9cc457b83f314fc",
+              "platform": "instagram",
+              "username": "nashtaktik",
+              "displayName": "nash taktik dan strategy",
+              "profilePicture": "https://scontent-cdg6-1.cdninstagram.com/v/t51.82787-19/825324029_18120061162813913_2401765876669049141_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GP1xMTHZ_eqAGWBAADVpg-hWyVQhbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=arGr6vOzOrUQ7kNvwHL-dHT&_nc_oc=AdoptIwkoy9WW1cOUkAR4owuP7YUhHU4REiwZ-n_f4gQ-8_j4VXQRsmN9xTrnyGZZoc&_nc_zt=24&_nc_ht=scontent-cdg6-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=ilQ2Pi3_CGV66-_aUqehKA&_nc_tpa=Q5bMBQJlbSv0LanNgJtAJl_h0ETougtJiGDaH0HomT80ziDoABQegC90V0rAYPMzwHGsWE-2RTuKEDQT0g&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYO_J2hWlgut6JjbQW_1qRmK3ZydmD8ARhA2mOuSDZcHg&oe=6B3D1F51",
+              "isActive": true,
+              "profileId": "6abbb25c1a54ef2d7fc5cef7"
+            },
+            "profileId": "6abbb25c1a54ef2d7fc5cef7",
+            "customMedia": [],
+            "scheduledFor": "2027-01-02T02:08:19.959Z",
+            "status": "processing",
+            "publishAttempts": 1,
+            "contentHash": "c518f33d45292bd56835717a1736cdb0"
+          }
+        ]
+      }
+    }
   }
 ]
